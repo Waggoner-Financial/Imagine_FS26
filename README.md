@@ -111,7 +111,7 @@ placeholders that name the spec section and query they need.
 | `src/generated/`                  | Types generated from those queries; never edit by hand            |
 | `src/components/card.tsx`         | The chrome every panel shares, including loading and error states |
 | `src/panels/deployment-panel.tsx` | The finished panel; copy its shape for the others                 |
-| `src/app.tsx`                     | The page layout, where each placeholder gets replaced             |
+| `src/app.tsx`                     | The page layout, where each panel is placed in the grid           |
 
 To build a panel:
 
@@ -119,7 +119,7 @@ To build a panel:
 2. Run `moon run dashboard:codegen` to generate its types.
 3. Create `src/panels/<name>-panel.tsx`: `useQuery` with `execute(...)`,
    rendered inside a `Card`, like the Deployment panel.
-4. Replace the panel's `PlaceholderPanel` in `src/app.tsx`.
+4. Render the panel in the grid in `src/app.tsx`.
 5. Check every state by switching sample portfolios, including the empty one.
 
 **Adding a dependency** (a chart library, say): add its exact version under

@@ -456,11 +456,6 @@ body {
   color: var(--down);
 }
 
-.placeholder {
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-
 .visually-hidden {
   position: absolute;
   width: 1px;
