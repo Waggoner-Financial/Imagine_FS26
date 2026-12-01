@@ -3,7 +3,6 @@ import type { ReactNode } from 'react';
 
 import { execute } from './api/client';
 import { portfoliosDocument } from './api/queries';
-import { PlaceholderPanel } from './components/placeholder-panel';
 import { PortfolioHeader } from './components/portfolio-header';
 import type { DashboardHorizon } from './generated/graphql';
 import { isHorizon } from './lib/horizons';
