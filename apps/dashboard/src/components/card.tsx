@@ -13,10 +13,11 @@ type CardProps = {
   title: string;
 };
 
-// The chrome every panel shares (spec §2): title and local controls on top,
-// the body, and the as-of date at the bottom. It also owns the loading and
-// error states, so each panel loads and fails on its own without blanking
-// the page (spec §6).
+// The chrome every panel shares (spec §2): title, local controls and a link
+// icon on top, the body, and the as-of date at the bottom. It also owns the
+// loading and error states, so each panel loads and fails on its own without
+// blanking the page (spec §6). The link points at a placeholder route for
+// the panel's deeper page, which the spec allows in v1 (spec §1).
 export function Card({
   actions,
   asOf,
@@ -30,7 +31,16 @@ export function Card({
     <section className="card" aria-busy={isLoading}>
       <header className="card-header">
         <h2 className="card-title">{title}</h2>
-        {actions}
+        <div className="card-tools">
+          {actions}
+          <a
+            className="card-link"
+            href={`#/panel/${title.toLowerCase().replaceAll(/[^a-z0-9]+/g, '-')}`}
+            aria-label={`Open ${title} details`}
+          >
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
       </header>
       <div className="card-body">
         {renderBody({ children, error, isLoading, onRetry })}

@@ -99,7 +99,7 @@ export function PriceActionPanel({
             asOf={payload.asOf}
           />
           {hasData && (
-            <p className="price-caption">
+            <p className="card-caption">
               Cumulative total return, rebased to 0% on{' '}
               {formatDate(payload.windowStart)}.
             </p>

@@ -144,8 +144,34 @@ body {
   font-weight: 600;
 }
 
+.card-tools {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-left: auto;
+}
+
+.card-link {
+  padding: 0 4px;
+  border-radius: 4px;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.card-link:hover,
+.card-link:focus-visible {
+  color: var(--accent);
+}
+
 .card-body {
   flex: 1;
+}
+
+/* The one caption style every panel uses for its window and disclosures. */
+.card-caption {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 0.8rem;
 }
 
 .card-footer {
@@ -268,11 +294,6 @@ body {
   outline-offset: 2px;
 }
 
-.rebalancer-caption {
-  margin: 12px 0 0;
-  color: var(--muted);
-  font-size: 0.75rem;
-}
 
 .rebalancer-summary {
   padding-bottom: 12px;
@@ -518,11 +539,6 @@ body {
   font-size: 0.9rem;
 }
 
-.price-caption {
-  margin: 8px 0 0;
-  color: var(--muted);
-  font-size: 0.8rem;
-}
 
 .price-tooltip {
   padding: 8px 10px;
@@ -752,10 +768,6 @@ body {
   color: var(--muted);
 }
 
-.treemap-caption {
-  background: none;
-  cursor: help;
-}
 
 .four-price-metric button:focus-visible {
   outline: 2px solid var(--accent);
@@ -807,11 +819,6 @@ body {
   font-size: 0.8rem;
 }
 
-.four-price-caption {
-  margin: 12px 0 0;
-  color: var(--muted);
-  font-size: 0.8rem;
-}
 
 /* Drift's mover tables: ticker on the left, figures right-aligned. */
 .movers {
@@ -914,10 +921,4 @@ body {
   display: flex;
   justify-content: space-between;
   padding: 2px 0;
-}
-
-.volcano-caption {
-  margin: 12px 0 0;
-  color: var(--muted);
-  font-size: 0.8rem;
 }

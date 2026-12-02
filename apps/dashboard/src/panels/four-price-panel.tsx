@@ -159,7 +159,7 @@ function FourPriceTable({
           ))}
         </ul>
       )}
-      <p className="four-price-caption">
+      <p className="card-caption">
         Weighted harmonic mean of holding multiples. Percentile and z-score rank
         the TW multiple against {ranking.universe} ({ranking.constituents}{' '}
         names).
