@@ -294,7 +294,6 @@ body {
   outline-offset: 2px;
 }
 
-
 .rebalancer-summary {
   padding-bottom: 12px;
   margin: 0;
@@ -539,7 +538,6 @@ body {
   font-size: 0.9rem;
 }
 
-
 .price-tooltip {
   padding: 8px 10px;
   border: 1px solid var(--border);
@@ -768,7 +766,6 @@ body {
   color: var(--muted);
 }
 
-
 .four-price-metric button:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
@@ -818,7 +815,6 @@ body {
   color: var(--muted);
   font-size: 0.8rem;
 }
-
 
 /* Drift's mover tables: ticker on the left, figures right-aligned. */
 .movers {
