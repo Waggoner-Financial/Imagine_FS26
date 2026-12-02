@@ -233,7 +233,7 @@ export function RebalancerPanel({
               <p>{expectedReturn.noTarget.join(', ')}</p>
             </section>
           )}
-          <p className="rebalancer-caption">
+          <p className="card-caption">
             Based on the latest close and current price targets; not annualized.
             Unaffected by the global time range.
           </p>

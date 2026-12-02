@@ -40,7 +40,7 @@ function MoverTable({
         {movers.map((mover) => (
           <tr key={mover.ticker}>
             <th scope="row">
-              <a href={`/stocks/${mover.ticker}`} title={mover.name}>
+              <a href={`#/stock/${mover.ticker}`} title={mover.name}>
                 {mover.ticker}
               </a>
             </th>
@@ -63,7 +63,6 @@ function DriftBody({ movers }: { movers: Movers }): ReactNode {
   const attribution = movers.attribution;
   return (
     <>
-      <p>Since the close of {formatDate(movers.baselineDate)}</p>
       <MoverTable caption="Top movers" movers={movers.top} />
       <MoverTable caption="Bottom movers" movers={movers.bottom} />
       <dl className="stats">
@@ -76,6 +75,9 @@ function DriftBody({ movers }: { movers: Movers }): ReactNode {
           value={formatShare(attribution?.bottomShare, attribution?.reason)}
         />
       </dl>
+      <p className="card-caption">
+        Since the close of the trade date, {formatDate(movers.baselineDate)}.
+      </p>
     </>
   );
 }

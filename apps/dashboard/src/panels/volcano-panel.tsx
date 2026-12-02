@@ -130,7 +130,7 @@ export function VolcanoPanel({
               pairs={risk.bottomCorrelations}
             />
           </div>
-          <p className="volcano-caption">
+          <p className="card-caption">
             Based on{' '}
             {formatRiskWindow(risk.windowDays, risk.requestedWindowDays)} of
             daily returns.{risk.windowNote != null && ` ${risk.windowNote}`}
